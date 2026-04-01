@@ -1,6 +1,6 @@
 ---
-name: lsp-navigate
-description: Navigate code using Language Server Protocol for precise go-to-definition, find-references, hover info, and symbol search. Use when needing to understand code structure deeply — tracing function calls, finding all usages of a symbol, understanding type hierarchies, or navigating unfamiliar codebases. Triggers on "go to definition", "find references", "where is this used", "what calls this", "show type info", "navigate to", "trace this function", "code intelligence".
+name: code-navigate
+description: Navigate code using grep-based heuristics for go-to-definition, find-references, hover info, and symbol search. Use when needing to understand code structure deeply — tracing function calls, finding all usages of a symbol, understanding type hierarchies, or navigating unfamiliar codebases. Triggers on "go to definition", "find references", "where is this used", "what calls this", "show type info", "navigate to", "trace this function", "code intelligence".
 ---
 
 # LSP Navigate — Code Intelligence via Language Server Protocol
